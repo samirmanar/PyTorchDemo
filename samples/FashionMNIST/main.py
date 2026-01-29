@@ -5,6 +5,8 @@ from torchvision import datasets, transforms
 from torch.utils.data import DataLoader
 import matplotlib.pyplot as plt
 
+print("pytorch version: ", torch.__version__)
+
 # -----------------------------
 # 1. Setup
 # -----------------------------
